@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Pribadi — Alfi Syahrin Ikhlasifirly</title>
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Konfigurasi Warna Kustom Tailwind -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand-primary': '#4F46E5',   // Indigo kustom
+            'brand-accent': '#06B6D4',    // Cyan kustom
+            'brand-dark': '#0F172A',      // Navy gelap kustom
+            'brand-surface': '#1E293B',   // Slate gelap kustom
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <!-- 1. NAVBAR -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Logo Nama -->
+        <a href="#home" class="text-xl font-bold tracking-tight text-brand-dark hover:text-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary rounded px-1 transition">
+          Alfi<span class="text-brand-primary">.dev</span>
+        </a>
+
+        <!-- Menu Navigasi Desktop -->
+        <ul class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+          <li>
+            <a href="#home" class="hover:text-brand-primary focus:outline-none focus:text-brand-primary active:text-indigo-800 transition">Home</a>
+          </li>
+          <li>
+            <a href="#tentang" class="hover:text-brand-primary focus:outline-none focus:text-brand-primary active:text-indigo-800 transition">Tentang</a>
+          </li>
+          <li>
+            <a href="#proyek" class="hover:text-brand-primary focus:outline-none focus:text-brand-primary active:text-indigo-800 transition">Proyek</a>
+          </li>
+          <li>
+            <a href="#kontak" class="px-4 py-2 rounded-lg bg-brand-primary text-white hover:bg-indigo-700 focus:outline-none focus:ring-2 focus:ring-brand-primary focus:ring-offset-2 active:scale-95 transition inline-block">Kontak</a>
+          </li>
+        </ul>
+
+        <!-- Tombol Hamburger Mobile -->
+        <button
+          id="menu-toggle"
+          type="button"
+          aria-label="Buka menu navigasi"
+          aria-expanded="false"
+          class="md:hidden inline-flex items-center justify-center p-2 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brand-primary active:bg-slate-200 transition"
+        >
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Menu Navigasi Mobile -->
+      <div id="mobile-menu" class="hidden md:hidden pb-4 pt-2 border-t border-slate-100">
+        <ul class="flex flex-col space-y-2 text-sm font-medium text-slate-700">
+          <li>
+            <a href="#home" class="block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-primary active:bg-slate-200 transition">Home</a>
+          </li>
+          <li>
+            <a href="#tentang" class="block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-primary active:bg-slate-200 transition">Tentang</a>
+          </li>
+          <li>
+            <a href="#proyek" class="block px-3 py-2 rounded-lg hover:bg-slate-100 hover:text-brand-primary active:bg-slate-200 transition">Proyek</a>
+          </li>
+          <li>
+            <a href="#kontak" class="block px-3 py-2 rounded-lg bg-brand-primary text-white text-center hover:bg-indigo-700 active:bg-indigo-800 transition">Kontak</a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section id="home" class="bg-gradient-to-br from-brand-dark via-brand-surface to-indigo-950 text-white py-20 sm:py-28 lg:py-32">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <!-- Placeholder Foto Profil dengan Inisial -->
+        <div class="mx-auto mb-6 w-28 h-28 sm:w-32 sm:h-32 rounded-full bg-gradient-to-tr from-brand-primary to-brand-accent p-1 shadow-xl">
+          <div class="w-full h-full rounded-full bg-brand-dark flex items-center justify-center text-3xl sm:text-4xl font-bold tracking-wider text-white">
+            AP
+          </div>
+        </div>
+
+        <!-- Nama Lengkap -->
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-4">
+          Alfi Syahrin Ikhalsifirly
+        </h1>
+
+        <!-- Tagline -->
+        <p class="text-lg sm:text-xl text-slate-300 font-medium mb-8">
+          Front-End Developer <span class="text-brand-accent mx-2">|</span> UI Designer
+        </p>
+
+        <!-- Dua Tombol Aksi -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a
+            href="#proyek"
+            class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-brand-primary text-white font-semibold shadow-lg hover:bg-indigo-500 focus:outline-none focus:ring-2 focus:ring-brand-accent focus:ring-offset-2 focus:ring-offset-brand-dark active:scale-95 transition"
+          >
+            Lihat Proyek
+          </a>
+          <a
+            href="#kontak"
+            class="w-full sm:w-auto px-7 py-3.5 rounded-xl border border-slate-400/50 text-white font-semibold hover:bg-white/10 hover:border-brand-accent focus:outline-none focus:ring-2 focus:ring-brand-accent focus:ring-offset-2 focus:ring-offset-brand-dark active:scale-95 transition"
+          >
+            Hubungi Saya
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT SECTION -->
+    <section id="tentang" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-12">
+          <p class="text-sm font-semibold uppercase tracking-widest text-brand-primary mb-2">Tentang Saya</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-brand-dark">Mengenal Lebih Dekat</h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-start">
+          <!-- Kolom Kiri: Bio Singkat -->
+          <div class="space-y-4 text-slate-600 leading-relaxed text-base sm:text-lg">
+            <p>
+              Halo! Saya <strong class="text-brand-dark">Alfi Syahrin Ikhlasifirly/strong>, seorang Front-End Developer dan UI Designer yang berfokus pada pembuatan antarmuka web modern, cepat, dan mudah digunakan di berbagai ukuran layar.
+            </p>
+            <p>
+              Saya terbiasa menerjemahkan desain mockup menjadi kode HTML, CSS, dan JavaScript yang bersih serta terstruktur. Penggunaan utilitas seperti Tailwind CSS membantu saya menjaga konsistensi desain sekaligus mempercepat proses pengembangan.
+            </p>
+            <p>
+              Di luar coding, saya gemar mengeksplorasi tren desain antarmuka terbaru, membaca dokumentasi teknologi web, dan berkontribusi pada proyek open-source untuk terus mengasah kemampuan teknis.
+            </p>
+          </div>
+
+          <!-- Kolom Kanan: Daftar Skills (Badge/Tag) -->
+          <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8">
+            <h3 class="text-xl font-bold text-brand-dark mb-5">Keahlian &amp; Teknologi</h3>
+            <div class="flex flex-wrap gap-3">
+              <span class="px-4 py-2 rounded-full text-sm font-semibold bg-indigo-100 text-brand-primary hover:bg-brand-primary hover:text-white transition cursor-default">HTML5</span>
+              <span class="px-4 py-2 rounded-full text-sm font-semibold bg-cyan-100 text-cyan-800 hover:bg-brand-accent hover:text-white transition cursor-default">CSS3</span>
+              <span class="px-4 py-2 rounded-full text-sm font-semibold bg-amber-100 text-amber-800 hover:bg-amber-500 hover:text-white transition cursor-default">JavaScript (ES6+)</span>
+              <span class="px-4 py-2 rounded-full text-sm font-semibold bg-sky-100 text-sky-800 hover:bg-sky-600 hover:text-white transition cursor-default">Tailwind CSS</span>
+              <span class="px-4 py-2 rounded-full text-sm font-semibold bg-blue-100 text-blue-800 hover:bg-blue-600 hover:text-white transition cursor-default">React</span>
+              <span class="px-4 py-2 rounded-full text-sm font-semibold bg-emerald-100 text-emerald-800 hover:bg-emerald-600 hover:text-white transition cursor-default">Vue.js</span>
+              <span class="px-4 py-2 rounded-full text-sm font-semibold bg-purple-100 text-purple-800 hover:bg-purple-600 hover:text-white transition cursor-default">Figma</span>
+              <span class="px-4 py-2 rounded-full text-sm font-semibold bg-slate-200 text-slate-800 hover:bg-brand-dark hover:text-white transition cursor-default">Git &amp; GitHub</span>
+              <span class="px-4 py-2 rounded-full text-sm font-semibold bg-rose-100 text-rose-800 hover:bg-rose-600 hover:text-white transition cursor-default">Responsive Design</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="proyek" class="py-16 sm:py-24 bg-slate-50 border-t border-slate-200">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <p class="text-sm font-semibold uppercase tracking-widest text-brand-primary mb-2">Portofolio</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-brand-dark mb-3">Proyek Pilihan</h2>
+          <p class="text-slate-600">Beberapa karya aplikasi web dan antarmuka yang pernah saya kerjakan.</p>
+        </div>
+
+        <!-- Grid 3 Kolom (1 di Mobile, 2 di Tablet, 3 di Desktop) -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Kartu Proyek 1 -->
+          <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col">
+            <div class="h-48 bg-gradient-to-r from-brand-primary to-indigo-400 flex items-center justify-center text-white font-semibold text-lg">
+              [ Preview Dashboard Analitik ]
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <h3 class="text-xl font-bold text-brand-dark mb-2">Dashboard Analitik UMKM</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">
+                Aplikasi web untuk memantau penjualan harian, stok barang, dan laporan keuangan secara real-time dengan tampilan yang bersih dan responsif.
+              </p>
+              <a
+                href="#proyek"
+                class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-brand-dark text-white text-sm font-semibold hover:bg-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary focus:ring-offset-2 active:scale-95 transition"
+              >
+                Lihat Detail
+              </a>
+            </div>
+          </article>
+
+          <!-- Kartu Proyek 2 -->
+          <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col">
+            <div class="h-48 bg-gradient-to-r from-brand-accent to-teal-500 flex items-center justify-center text-white font-semibold text-lg">
+              [ Preview E-Commerce Kopi ]
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <h3 class="text-xl font-bold text-brand-dark mb-2">Toko Kopi Nusantara</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">
+                Landing page dan katalog produk e-commerce untuk roastery kopi lokal, dilengkapi fitur filter kategori serta keranjang belanja interaktif.
+              </p>
+              <a
+                href="#proyek"
+                class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-brand-dark text-white text-sm font-semibold hover:bg-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary focus:ring-offset-2 active:scale-95 transition"
+              >
+                Lihat Detail
+              </a>
+            </div>
+          </article>
+
+          <!-- Kartu Proyek 3 -->
+          <article class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition duration-300 flex flex-col">
+            <div class="h-48 bg-gradient-to-r from-slate-800 to-brand-primary flex items-center justify-center text-white font-semibold text-lg">
+              [ Preview Aplikasi Tugas ]
+            </div>
+            <div class="p-6 flex flex-col flex-1">
+              <h3 class="text-xl font-bold text-brand-dark mb-2">TaskFlow Manager</h3>
+              <p class="text-slate-600 text-sm leading-relaxed mb-6 flex-1">
+                Web app manajemen tugas bergaya Kanban untuk membantu tim kecil mengatur prioritas pekerjaan, tenggat waktu, dan progres proyek.
+              </p>
+              <a
+                href="#proyek"
+                class="inline-flex items-center justify-center px-4 py-2.5 rounded-lg bg-brand-dark text-white text-sm font-semibold hover:bg-brand-primary focus:outline-none focus:ring-2 focus:ring-brand-primary focus:ring-offset-2 active:scale-95 transition"
+              >
+                Lihat Detail
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 5. FOOTER -->
+  <footer id="kontak" class="bg-brand-dark text-slate-300 pt-16 pb-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-10 pb-12 border-b border-slate-800">
+        <!-- Kolom 1: Info Kontak -->
+        <div>
+          <h3 class="text-xl font-bold text-white mb-4">
+            Alfi<span class="text-brand-accent">.dev</span>
+          </h3>
+          <ul class="space-y-2 text-sm text-slate-400">
+            <li>Email: Alfi Syahrin Ikhlasifirly@gmail.com</li>
+            <li>Telepon: +62 2500016084</li>
+            <li>Lokasi: Yogyakarta, Indonesia</li>
+          </ul>
+        </div>
+
+        <!-- Kolom 2: Link Navigasi -->
+        <div>
+          <h4 class="text-sm font-semibold uppercase tracking-wider text-white mb-4">Navigasi</h4>
+          <ul class="space-y-2 text-sm">
+            <li>
+              <a href="#home" class="hover:text-brand-accent focus:outline-none focus:text-brand-accent active:text-white transition">Home</a>
+            </li>
+            <li>
+              <a href="#tentang" class="hover:text-brand-accent focus:outline-none focus:text-brand-accent active:text-white transition">Tentang</a>
+            </li>
+            <li>
+              <a href="#proyek" class="hover:text-brand-accent focus:outline-none focus:text-brand-accent active:text-white transition">Proyek</a>
+            </li>
+            <li>
+              <a href="#kontak" class="hover:text-brand-accent focus:outline-none focus:text-brand-accent active:text-white transition">Kontak</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Kolom 3: Media Sosial (Placeholder Teks) -->
+        <div>
+          <h4 class="text-sm font-semibold uppercase tracking-wider text-white mb-4">Media Sosial</h4>
+          <div class="flex flex-wrap gap-3 text-sm">
+            <a href="#" class="px-3 py-1.5 rounded-lg bg-brand-surface text-slate-200 hover:bg-brand-primary hover:text-white focus:outline-none focus:ring-2 focus:ring-brand-accent active:scale-95 transition">GitHub</a>
+            <a href="#" class="px-3 py-1.5 rounded-lg bg-brand-surface text-slate-200 hover:bg-brand-primary hover:text-white focus:outline-none focus:ring-2 focus:ring-brand-accent active:scale-95 transition">LinkedIn</a>
+            <a href="#" class="px-3 py-1.5 rounded-lg bg-brand-surface text-slate-200 hover:bg-brand-primary hover:text-white focus:outline-none focus:ring-2 focus:ring-brand-accent active:scale-95 transition">Dribbble</a>
+            <a href="#" class="px-3 py-1.5 rounded-lg bg-brand-surface text-slate-200 hover:bg-brand-primary hover:text-white focus:outline-none focus:ring-2 focus:ring-brand-accent active:scale-95 transition">Instagram</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-center text-xs text-slate-500 mt-8">
+        &copy; 2026 Alfi Syahrin Ikhlasifirly. Dibuat dengan Tailwind CSS.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script Toggle Menu Mobile -->
+  <script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('icon-open');
+    const iconClose = document.getElementById('icon-close');
+
+    menuToggle.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden', !isHidden);
+      iconClose.classList.toggle('hidden', isHidden);
+      menuToggle.setAttribute('aria-expanded', String(!isHidden));
+    });
+
+    // Tutup menu mobile otomatis saat link diklik
+    mobileMenu.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  </script>
+</body>
+</html>
